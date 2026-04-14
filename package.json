@@ -1,0 +1,12 @@
+{
+  "name": "quanzhan",
+  "version": "1.0.0",
+  "description": "全栈任务管理应用",
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "test": "cd backend && npm test",
+    "install:backend": "cd backend && npm install"
+  },
+  "keywords": ["全栈", "full-stack", "nodejs", "express"],
+  "license": "MIT"
+}
